@@ -1,1 +1,1 @@
-Spy Phone App silently monitors Android phone activity. This monitoring and spying app tracks SMS, GPS locations, Photos and more. Spy Phone offers you with the answer where your kid or employee is. Simple, yet powerful tracking app that works in real time
+_**[Spy Phone App](http://spy-cellphone.com/)**_ silently monitors Android phone activity. This monitoring and spying app tracks SMS, GPS locations, Photos and more. Spy Phone offers you with the answer where your kid or employee.
